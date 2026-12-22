@@ -256,7 +256,7 @@
     "memberSince": "2009-03-29T11:53:55.000+00:00",
     "uniqueId": "hhit-7046cdebb582febcef5ebb40e72a5971",
     "name": "Olimpo",
-    "online": true,
+    "online": false,
     "isAdmin": false
   },
   {
@@ -272,7 +272,7 @@
   {
     "gender": "m",
     "motto": "Apprendista Scelto G",
-    "habboFigure": "hr-145-40.hd-180-10.ch-210-1408.lg-270-1408.sh-300-1408.ha-1008.ea-5743-1408",
+    "habboFigure": "hr-145-40.hd-180-10.ch-5256.lg-6526.sh-5869-66-1408.ha-1008.ea-5743-1408",
     "memberSince": "2009-06-13T11:17:50.000+00:00",
     "uniqueId": "hhit-4a479ef8db6255a9d26cda388ee00de1",
     "name": "el--rudy",
@@ -352,7 +352,7 @@
   {
     "gender": "m",
     "motto": "ER BOMBER !",
-    "habboFigure": "hd-3095-1370.ch-3459.lg-3460.sh-3275-1413.ha-1006.he-1608.fa-3462-1427.ca-6636-1413.pt-6635-1408",
+    "habboFigure": "hd-3095-1370.ch-3459.lg-3460.sh-3275-1413.ha-1006.he-1608.fa-3462-1427.ca-6636-1413.pt-6635-1408.mc-6632-102",
     "memberSince": "2010-01-10T10:04:19.000+00:00",
     "uniqueId": "hhit-9a8a5badd64dda4e6ebc49b34559d23e",
     "name": "cristian666",
@@ -896,7 +896,7 @@
     "memberSince": "2013-08-11T13:29:56.000+00:00",
     "uniqueId": "hhit-068c88797000dbf1de26254109ed7e89",
     "name": "metal187",
-    "online": false,
+    "online": true,
     "isAdmin": false
   },
   {
@@ -1022,11 +1022,11 @@
   {
     "gender": "f",
     "motto": "Nell'abbandono nutriamo amore",
-    "habboFigure": "hr-4117-49-49.hd-4023-28.ch-5560-110-110.lg-3018-110.he-3740.fa-4058-92.cc-3289-110",
+    "habboFigure": "hr-3920-53-61.hd-4023-28.ch-5560-110-110.lg-5970-81.sh-730-110.he-3740.fa-5467.cc-9563-110",
     "memberSince": "2014-09-19T12:53:03.000+00:00",
     "uniqueId": "hhit-b1dfe28796c9679dd867161491f08f84",
     "name": "Annika",
-    "online": false,
+    "online": true,
     "isAdmin": false
   },
   {
@@ -1122,7 +1122,7 @@
   {
     "gender": "f",
     "motto": "Tutti per uno, uno per me",
-    "habboFigure": "hr-6453-59-61.hd-3105-1390.ch-3245-106.lg-3019-96.ha-3620.fa-4168-1328.cc-3692-110-96.pt-6077",
+    "habboFigure": "hr-515-33.hd-3105-1390.ch-630-84.lg-695-84.sh-735-84.ha-1003-66",
     "memberSince": "2015-05-24T22:08:52.000+00:00",
     "uniqueId": "hhit-ee34de666f5334797a9e4048bdfc50df",
     "name": "surjitilfur",
@@ -1502,7 +1502,7 @@
   {
     "gender": "m",
     "motto": "siete di una banalita disarmante",
-    "habboFigure": "hr-3860-1404-1404.hd-3721-18.ch-6353.lg-3596-100-84.sh-3419-1430-1430.ha-4027-100-85.he-3740.ca-4037-100-1430.cc-4028-100-1430.pt-6635-100.mc-6633-67-73",
+    "habboFigure": "hr-3860-1404-1404.hd-3721-18.ch-5021-1408-1408.lg-5022-100-84.sh-5023-73-1430.ha-5020-100-85.he-3740.ca-4037-100-1430.pt-6635-100.mc-6633-67-96",
     "memberSince": "2018-11-24T06:59:14.000+00:00",
     "uniqueId": "hhit-969ecf0942f95166650cb94bf7747bc8",
     "name": "sir.crocodile",
@@ -1512,11 +1512,11 @@
   {
     "gender": "m",
     "motto": "Chi ti ama ti sbuccia la frutta",
-    "habboFigure": "hr-828-42.hd-180-26.ch-3203-110.lg-3483-110-110.sh-3587-92-92.he-3820-92.ea-1405.fa-5948-92.ca-5936-92.mc-5461-64-110",
+    "habboFigure": "hr-4090-1407.hd-205-22.ch-210-110.lg-5594-110.sh-3587-92-92.ha-1003-64.he-1609-110.ea-5392.fa-5948-92.ca-5936-92",
     "memberSince": "2018-12-15T22:24:27.000+00:00",
     "uniqueId": "hhit-6628864a89f8c835fd06ae8948ddb07b",
     "name": "Kattrocchi",
-    "online": false,
+    "online": true,
     "isAdmin": false
   },
   {
@@ -1776,7 +1776,7 @@
     "memberSince": "2020-04-15T14:41:08.000+00:00",
     "uniqueId": "hhit-1e37a47d817e89def459a68c179a0d7b",
     "name": "MVPsimo_",
-    "online": false,
+    "online": true,
     "isAdmin": false
   },
   {
@@ -2732,11 +2732,11 @@
   {
     "gender": "m",
     "motto": "aiutante G.D",
-    "habboFigure": "hr-3841-42.hd-209-8.ch-210-72.lg-3864.sh-300-84.ha-3461.ca-6636-64.cc-3863-72.pt-6635-64.mc-6548-1408",
+    "habboFigure": "hr-3841-42.hd-209-8.ch-3321-72.lg-3596-1408-1408.sh-4112-72-1408.ha-3461.ca-6636-64.cc-3863-72.pt-6635-64.mc-6548-1408",
     "memberSince": "2025-05-07T11:16:49.000+00:00",
     "uniqueId": "hhit-de8e2328ed3f3e1c7b894290877d8369",
     "name": "andrea2270@",
-    "online": true,
+    "online": false,
     "isAdmin": false
   },
   {
